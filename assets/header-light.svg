@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="196" viewBox="0 0 840 196" fill="none">
+  <rect width="840" height="196" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <path d="M0 48H840M0 98H840M0 148H840M210 0V196M420 0V196M630 0V196" stroke="#F0F2F5" stroke-width="1"/>
+  <rect x="36" y="38" width="4" height="120" fill="#0F766E"/>
+  <text x="58" y="64" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">FRONTEND &amp; PRODUCT ENGINEER · SEOUL</text>
+  <text x="58" y="106" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">양정규  Jungkyu Yang</text>
+  <text x="58" y="140" fill="#424A53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', sans-serif" font-size="15.5" font-weight="400">TypeScript · React · Next.js — 결제·운영 플랫폼과 AI 개발자 도구를 만듭니다.</text>
+  <rect x="652" y="42" width="152" height="32" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <circle cx="670" cy="58" r="4" fill="#0F766E"/>
+  <text x="682" y="63" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Building ReproSnap</text>
+</svg>
