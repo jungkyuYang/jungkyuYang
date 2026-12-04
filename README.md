@@ -26,7 +26,7 @@
 #### [ReproSnap](https://github.com/jungkyuYang/reprosnap) — 1-Click Browser Bug to Playwright & AI Context
 - **문제**: QA·운영 중 버그가 발생할 때마다 콘솔 에러·네트워크 응답·클릭 단계를 수동으로 모아 AI 코딩 에이전트(Claude Code / Cursor)에 넘기는 반복 비용.
 - **구현**: 최소 권한 Chrome MV3(`activeTab` + `chrome.scripting` `world: "MAIN"`, strict CSP 대응) · 2.5초 인과 트리거 체인 · JWT/토큰 자동 로컬 마스킹(`sanitizer.js`) · 실행 가능한 Playwright `.spec.ts` 및 로컬 에이전트 브릿지(`127.0.0.1:49210`) 출력.
-- **링크**: [Overview](https://jungkyuyang.github.io/reprosnap/) · [Source Code (MIT)](https://github.com/jungkyuYang/reprosnap)
+- **링크**: [Chrome Web Store](https://chromewebstore.google.com/detail/reprosnap-%E2%80%94-bug-to-ai-age/elponamamiancmkbkmbaobllfbhmjccp) · [Overview](https://jungkyuyang.github.io/reprosnap/) · [Source Code (MIT)](https://github.com/jungkyuYang/reprosnap)
 
 #### KONDA Platform (케이워크파트너스) — Frontend Engineer
 - **역할**: 다날 KONDA 카드 발급·결제 흐름 및 내부 운영 어드민 프론트엔드 설계·구현·운영.
