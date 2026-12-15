@@ -7,7 +7,7 @@
 <br/>
 
 복잡한 비즈니스 흐름을 예측 가능한 UI와 안정적인 상태로 설계하는 **프론트엔드·프로덕트 엔지니어**입니다.  
-실서비스 결제·운영 플랫폼(KONDA)과 AI 코딩 에이전트용 브라우저 디버깅 도구([ReproSnap](https://jungkyuyang.github.io/reprosnap/))를 만들고 있습니다.
+결제·환전 무인 키오스크(KONDA)와 브라우저 오류 재현 도구([ReproSnap](https://chromewebstore.google.com/detail/reprosnap-%E2%80%94-bug-to-ai-age/elponamamiancmkbkmbaobllfbhmjccp))를 설계·구현·운영하고 있습니다.
 
 ---
 
@@ -15,27 +15,34 @@
 
 | 영역 | 주요 기술 |
 | :--- | :--- |
-| **Frontend** | `TypeScript` · `React` · `Next.js` · `JavaScript` · `Tailwind CSS` · `TanStack Query` · `Zustand` |
-| **Backend & Data** | `Node.js` · `PostgreSQL` · `REST API` |
-| **Quality & Platform** | `Playwright` · `Vitest` · `Chrome Extension (MV3)` · `GitHub Actions` |
+| **Frontend** | `TypeScript` · `React` · `Next.js` · `JavaScript (ESM)` · `Tailwind CSS` · `TanStack Query` · `Zustand` · `Three.js (R3F)` |
+| **Backend & Runtime** | `Node.js` · `Cloudflare Workers (D1/KV)` · `PostgreSQL` · `WebSocket` · `Service Worker` |
+| **Quality & Platform** | `Playwright` · `Vitest` · `node:test` · `Chrome Extension (MV3)` · `GitHub Actions` · `Jenkins` |
 
 ---
 
 ### Selected Work
 
+#### 케이워크파트너스 (2026.03 ~ 현재) — Frontend Developer
+- **온라인 무인 환전 키오스크 (KONDA)**: 다날 API 흐름과 화면을 대조해 카드 재발급·충전 절차를 **7→6단계(약 14%)**로 단축. 보류·조회 복구 기준 재정의, 브라우저 기반 미들웨어 에러 시뮬레이터·Vitest 회귀 테스트로 안정화 이후 **거래 장애·금전·시재사고 0건** 유지. Service Worker 사전 캐시(**6.68MB→0B**), FSD 구조화 및 점진적 JS→TS 전환. *(React · Vite · TypeScript · Zustand · TanStack Query · WebSocket)*
+- **오프라인 무인 환전 키오스크**: React UI + Node.js 로컬 서버 + Windows EXE 전 과정 단독 구축. COEX 제84회 프랜차이즈 창업박람회 시연 및 TIPS 온누리상품권 키오스크(7개 언어) 확장.
+- **테일러머신 공식 웹**: Next.js · Three.js(R3F) · next-intl(4개 언어) · NextAuth.js · React Hook Form · Zod 기반 3D 제품 뷰어 및 도입 문의 구축, 3D 키오스크 안내 영상 2편 적용.
+
 #### [ReproSnap](https://github.com/jungkyuYang/reprosnap) — 1-Click Browser Bug to Playwright & AI Context
 - **문제**: QA·운영 중 버그가 발생할 때마다 콘솔 에러·네트워크 응답·클릭 단계를 수동으로 모아 AI 코딩 에이전트(Claude Code / Cursor)에 넘기는 반복 비용.
-- **구현**: 최소 권한 Chrome MV3(`activeTab` + `chrome.scripting` `world: "MAIN"`, strict CSP 대응) · 2.5초 인과 트리거 체인 · JWT/토큰 자동 로컬 마스킹(`sanitizer.js`) · 실행 가능한 Playwright `.spec.ts` 및 로컬 에이전트 브릿지(`127.0.0.1:49210`) 출력.
-- **링크**: [Chrome Web Store](https://chromewebstore.google.com/detail/reprosnap-%E2%80%94-bug-to-ai-age/elponamamiancmkbkmbaobllfbhmjccp) · [Overview](https://jungkyuyang.github.io/reprosnap/) · [Source Code (MIT)](https://github.com/jungkyuYang/reprosnap)
+- **구현**: 최소 권한 Chrome MV3(`activeTab` + `chrome.scripting` `world: "MAIN"`, strict CSP 대응) · 2.5초 인과 트리거 체인 · 로컬 시크릿 마스킹(`sanitizer.js`) · 실행 가능한 Playwright `.spec.ts` 및 AI 디버깅 컨텍스트 출력. *(`JavaScript (ESM)` · `Chrome MV3` · `Playwright` · `Node.js` · `node:test`)*
+- **링크**: [Chrome Web Store (v0.3.0)](https://chromewebstore.google.com/detail/reprosnap-%E2%80%94-bug-to-ai-age/elponamamiancmkbkmbaobllfbhmjccp) · [Overview](https://jungkyuyang.github.io/reprosnap/) · [Source Code (MIT)](https://github.com/jungkyuYang/reprosnap)
 
-#### KONDA Platform (케이워크파트너스) — Frontend Engineer
-- **역할**: 다날 KONDA 카드 발급·결제 흐름 및 내부 운영 어드민 프론트엔드 설계·구현·운영.
-- **집중 영역**: TypeScript·Next.js·TanStack Query·Zustand 기반 상태 일관성 확보, 중복 요청·예외 케이스 방어, 실사용 피드백 기반 UX 개선.
+#### More Projects & Open Source
+- **[Perplexity 공식 Node.js SDK PR #22](https://github.com/perplexityai/perplexity-node/pull/22)** *(병합 완료)*: TypeScript 타입 정의를 역추적해 공식 SDK README 스트리밍 응답 예제 오류 수정.
+- **[덕업일지 (kpopquiz.app)](https://kpopquiz.app)**: Cloudflare Workers(D1/KV) · Perplexity Sonar 기반 팬덤 퀴즈 웹 서비스 (`CLS 0.164→0.000`, `LCP 0.52~0.88s`).
+- **[ReproWeb Agent](https://reproweb-agent.vercel.app)** ([Source](https://github.com/jungkyuYang/reproweb-agent)): TypeScript · MCP · A2A · Vitest 기반 브라우저 진단 에이전트.
 
 ---
 
 ### Links
 
-- **Portfolio**: [jungkyu.dev](https://github.com/jungkyuYang/jungkyu.dev)
+- **Portfolio PDF (v2.0.0)**: [개발자 양정규_포트폴리오.pdf (Google Drive)](https://drive.google.com/file/d/1bmcLXYZ6U4fe5KPqvUmewyDf8eeAL4UG/view?usp=sharing)
+- **Web**: [jungkyu-dev-pro.vercel.app](https://jungkyu-dev-pro.vercel.app)
 - **LinkedIn**: [linkedin.com/in/yangjungkyu](https://www.linkedin.com/in/yangjungkyu/)
 - **Contact**: `didwjd8590412@gmail.com`
