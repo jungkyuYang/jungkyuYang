@@ -30,8 +30,8 @@
 
 #### [ReproSnap](https://github.com/jungkyuYang/reprosnap) — 1-Click Browser Bug to Playwright & AI Context
 - **문제**: QA·운영 중 버그가 발생할 때마다 콘솔 에러·네트워크 응답·클릭 단계를 수동으로 모아 AI 코딩 에이전트(Claude Code / Cursor)에 넘기는 반복 비용.
-- **구현**: 최소 권한 Chrome MV3(`activeTab` + `chrome.scripting` `world: "MAIN"`, strict CSP 대응) · 2.5초 인과 트리거 체인 · 로컬 시크릿 마스킹(`sanitizer.js`) · 실행 가능한 Playwright `.spec.ts` 및 AI 디버깅 컨텍스트 출력. *(`JavaScript (ESM)` · `Chrome MV3` · `Playwright` · `Node.js` · `node:test`)*
-- **링크**: [Chrome Web Store (v0.3.0)](https://chromewebstore.google.com/detail/reprosnap-%E2%80%94-bug-to-ai-age/elponamamiancmkbkmbaobllfbhmjccp) · [Overview](https://jungkyuyang.github.io/reprosnap/) · [Source Code (MIT)](https://github.com/jungkyuYang/reprosnap)
+- **구현**: 최소 권한 Chrome MV3(`activeTab` + `chrome.scripting` `world: "MAIN"`, strict CSP 대응) · `PerformanceResourceTiming` 소급 Rewind 캡처 · 2.5초 인과 트리거 체인 · 로컬 시크릿 마스킹(`sanitizer.js`) · 실행 가능한 Playwright `.spec.ts` 및 AI 디버깅 컨텍스트 출력. *(`JavaScript (ESM)` · `Chrome MV3` · `Playwright` · `Node.js` · `node:test`)*
+- **링크**: [Chrome Web Store (v0.3.6)](https://chromewebstore.google.com/detail/reprosnap-%E2%80%94-bug-to-ai-age/elponamamiancmkbkmbaobllfbhmjccp) · [Overview](https://jungkyuyang.github.io/reprosnap/) · [Source Code (MIT)](https://github.com/jungkyuYang/reprosnap)
 
 #### More Projects & Open Source
 - **[Perplexity 공식 Node.js SDK PR #22](https://github.com/perplexityai/perplexity-node/pull/22)** *(병합 완료)*: TypeScript 타입 정의를 역추적해 공식 SDK README 스트리밍 응답 예제 오류 수정.
