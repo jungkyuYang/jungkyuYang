@@ -34,6 +34,7 @@
 - **링크**: [Chrome Web Store (v0.3.6)](https://chromewebstore.google.com/detail/reprosnap-%E2%80%94-bug-to-ai-age/elponamamiancmkbkmbaobllfbhmjccp) · [Overview](https://jungkyuyang.github.io/reprosnap/) · [Source Code (MIT)](https://github.com/jungkyuYang/reprosnap)
 
 #### More Projects & Open Source
+- **[Backend Visual Lab](https://github.com/jungkyuYang/backend-visual-lab)**: 6대 실전 백엔드 아키텍처 설계 가이드(쇼핑몰·결제·게임·토스급·채팅·티켓팅, ERD/SQL/패턴/Scale/DevOps) + MVC·GoF·N+1·gRPC·OAuth 도감 + 실제 Node.js·Hono·SQLite 8단계 장애 실습실 *(15종 인터랙티브 SVG · Strict TS/ESLint · 29개 통합 테스트)*.
 - **[Perplexity 공식 Node.js SDK PR #22](https://github.com/perplexityai/perplexity-node/pull/22)** *(병합 완료)*: TypeScript 타입 정의를 역추적해 공식 SDK README 스트리밍 응답 예제 오류 수정.
 - **[덕업일지 (kpopquiz.app)](https://kpopquiz.app)**: Cloudflare Workers(D1/KV) · Perplexity Sonar 기반 팬덤 퀴즈 웹 서비스 (`CLS 0.164→0.000`, `LCP 0.52~0.88s`).
 - **[ReproWeb Agent](https://reproweb-agent.vercel.app)** ([Source](https://github.com/jungkyuYang/reproweb-agent)): TypeScript · MCP · A2A · Vitest 기반 브라우저 진단 에이전트.
