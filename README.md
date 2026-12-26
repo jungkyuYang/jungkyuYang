@@ -28,7 +28,7 @@
 - **오프라인 무인 환전 키오스크**: React UI + Node.js 로컬 서버 + Windows EXE 전 과정 단독 구축. COEX 제84회 프랜차이즈 창업박람회 시연 및 TIPS 온누리상품권 키오스크(7개 언어) 확장.
 - **테일러머신 공식 웹**: Next.js · Three.js(R3F) · next-intl(4개 언어) · NextAuth.js · React Hook Form · Zod 기반 3D 제품 뷰어 및 도입 문의 구축, 3D 키오스크 안내 영상 2편 적용.
 
-#### 컬처메이커스 (2020.08 ~ 2022.06) — Frontend Developer *(산업기능요원 복무)*
+#### 컬처메이커스 (2020.08 ~ 2022.06) — Frontend Developer
 - **ChallenZ ON 고객 경험 개선**: GA(Google Analytics) 기반 핵심 퍼널 이탈 구간 분석 및 화면 구조 개편으로 **전환율 약 20% 개선**.
 - **결제·정산 백오피스**: 주문·정산 관리 화면 및 어드민 운영 기능 구축·유지보수.
 
